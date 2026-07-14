@@ -1,0 +1,10 @@
+# Data
+Data/
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
